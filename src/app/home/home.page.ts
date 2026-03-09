@@ -49,13 +49,13 @@ export class HomePage {
         result = this.firstValue! + this.secondValue!;
         break;
       case '-':
-        result = this.firstValue! + this.secondValue!;
+        result = this.firstValue! - this.secondValue!;
         break;
       case '*':
-        result = this.firstValue! + this.secondValue!;
+        result = this.firstValue! * this.secondValue!;
         break;
       case '/':
-        result = this.firstValue! + this.secondValue!;
+        result = this.firstValue! / this.secondValue!;
         break;
       default:
         return;
